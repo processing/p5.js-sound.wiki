@@ -68,8 +68,8 @@ It is useful to run tests in the browser, especially when trying to debug test f
     - Grunt CLI: ``npm install -g grunt-cli``
   1. **Fork, Clone, Configure Remotes, Install Dependencies**
     - Fork https://github.com/processing/p5.js to your github account.
-    - Clone your fork of the repo from Terminal: ``git clone --depth=50 https://github.com/<your-username>/p5.js``
-    - Navigate to the newly cloned directory: ``cd p5.js``
+    - Clone your fork of the repo from Terminal: ``git clone --depth=50 https://github.com/<your-username>/p5.js-sound``
+    - Navigate to the newly cloned directory: ``cd p5.js-sound``
     - Add a reference to the original repo as a remote called "upstream":
         ``git remote add upstream https://github.com/processing/p5.js``
     - Install Dependencies: ``npm install``  --> This creates a folder called "node_modules" with all the dependencies listed in "package.json"
@@ -84,12 +84,12 @@ It is useful to run tests in the browser, especially when trying to debug test f
       - ``checkout -b`` does both at the same time.
       - *This is a good idea in case your PR is not accepted right away, and you want to work on something else in the meantime. Because any commits you make to a branch with an unresolved pull requests will be added to the pull request.*
   4. **Make Some Edits...**
-    - p5.js and p5.min.js are built from the modules in the /src folder. Edit your module(s)
-    - ``grunt`` --> builds new version of the library. Also runs a bunch of other tasks defined in Gruntfile.js, including jshint which enforces [these style guidelines](https://github.com/processing/p5.js/blob/master/src/.jshintrc).
+    - p5.sound.js and p5.sound.min.js are built from the modules in the /src folder. Edit your module(s)
+    - ``grunt`` --> builds new version of the library. Also runs a bunch of other tasks defined in Gruntfile.js, including jshint which enforces [these style guidelines](https://github.com/processing/p5.sound.js/blob/master/src/.jshintrc).
     - ``grunt watch`` --> every time you save, grunt re-builds the library
     - *Recommended: create an example in the /examples folder to manually test whatever you're working on if it is a bug fix or new feature. You may consider adding this as an example, or leave it out when you commit changes.*
   5. **Write Automated Tests** ^
-    - Tests live in "test/unit/<unit_name>" and are linked via "[test/test.html](https://github.com/processing/p5.js/blob/master/test/test.html)" 
+    - Tests live in "test/unit/<unit_name>" and are linked via "[test/test.html](https://github.com/processing/p5.js-sound/blob/master/test/test.html)" 
     - [More info on Testing with p5.js](https://github.com/processing/p5.js/wiki/Development#testing)
   6. **Document Changes** ^
     - Documentation is generated automatically from inline comments when you run ``grunt yui``

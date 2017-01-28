@@ -40,7 +40,8 @@ _If you have contributions, feedback, bug reports, or ideas to share, get involv
 
 Ideally, all new functions will be implemented with unit tests and inline documentation. A good example for how to format and write inline documentation can be seen in [p5.Oscillator](https://github.com/processing/p5.js-sound/blob/master/src/oscillator.js). Examples of unit tests can be found in the [tests](https://github.com/processing/p5.js-sound/tree/master/test/tests) directory. Directions for adding your own tests and including them are below.
 
-The testing is done with [grunt-mocha](https://github.com/kmiyashiro/grunt-mocha) which uses [mocha](http://visionmedia.github.io/mocha/) test framework with [phantomjs](http://phantomjs.org/download.html). 
+The testing is done with the [mocha](http://visionmedia.github.io/mocha/) test framework and by running the tests in a browser window.
+
 To get started:
 
 1. Install dependencies.
@@ -52,13 +53,13 @@ To get started:
 
 2. Add test files corresponding to files in `src` (more info about Chai assert style TDD phrasing [here](http://chaijs.com/api/assert/)). 
 3. Link to the src and test files in `test.html`. 
-4. Run the tests with `grunt mocha`.
+4. Run the tests in the browser (see below)
 
 #### Running tests in the browser
-It is useful to run tests in the browser, especially when trying to debug test failures.  To run the tests in the browser:
+It is useful to run tests in the browser, especially when trying to debug test failures on different browsers. To run the tests in the browser:
 
-1. Run the connect server. ```grunt connect -keepalive```
-2. Open test/test.html in your favourite web browser.
+1. Run the connect server. ```grunt connect -keepalive``` or ```python -m SimpleHTTPServer```
+2. Open `localhost:8000/test/test.html` in your favourite web browser, or multiple browsers.
 
 ### Master branch development
 

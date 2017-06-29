@@ -1,5 +1,5 @@
 # Contribute
-_If you have contributions, feedback, bug reports, or ideas to share, get involved! Email hello@jasonsigal.cc, or [join the discussion on github](https://github.com/processing/p5.js-sound/issues) to let the community know what you plan to work on (and to make sure we're not already working on it). There is plenty to do...check out the [to do list](https://github.com/processing/p5.js-sound/blob/master/todo.md)._
+_If you have contributions, feedback, bug reports, or ideas to share, get involved! [Join the discussion on github](https://github.com/processing/p5.js-sound/issues) to let the community know what you plan to work on (and to make sure we're not already working on it). There is plenty to do...check out the [to do list](https://github.com/processing/p5.js-sound/blob/master/todo.md)._
 
 # Getting Started
 
@@ -36,7 +36,7 @@ _If you have contributions, feedback, bug reports, or ideas to share, get involv
 
 `examples/` Contains code examples including a port of all of Dan Shiffman's [Learning Processing](learningprocessing.com), as well as an empty-empty example that demonstrates setting up a sketch, and examples related to specific [tutorials](https://github.com/processing/p5.js/wiki/Tutorials).
 
-###Testing
+### Testing
 
 Ideally, all new functions will be implemented with unit tests and inline documentation. A good example for how to format and write inline documentation can be seen in [p5.Oscillator](https://github.com/processing/p5.js-sound/blob/master/src/oscillator.js). Examples of unit tests can be found in the [tests](https://github.com/processing/p5.js-sound/tree/master/test/tests) directory. Directions for adding your own tests and including them are below.
 
@@ -60,6 +60,28 @@ It is useful to run tests in the browser, especially when trying to debug test f
 
 1. Run the connect server. ```grunt connect -keepalive``` or ```python -m SimpleHTTPServer```
 2. Open `localhost:8000/test/test.html` in your favourite web browser, or multiple browsers.
+
+### Linting
+We use [eslint](http://eslint.org/) to help with code styling and conventions. The goal is to have some consistent styles that nudge all contributors towards good standards/best practices without the need to get nitpicky in code review. It is optional for now, but should be helpful for developers who choose to use it. 
+
+Linting rules are in this file: `src/.eslintrc`
+
+### How to use it
+
+##### Lint task
+`npm install` to update dependencies
+`grunt lint` lints `src/` directory
+
+##### auto-fix errors
+You can also run lint individual files from the terminal, with the optional -fix flag that will fix some (but not all) linting errors
+
+##### Linting hints in your IDE
+`npm install -g eslint`
+`eslint src/audioin.js --fix`
+
+You can also install tools for your code editor:
+- eslint http://eslint.org/docs/user-guide/integrations
+- editor config: http://editorconfig.org/#download
 
 ### Master branch development
 

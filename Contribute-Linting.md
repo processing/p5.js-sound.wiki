@@ -1,0 +1,1 @@
+https://github.com/processing/p5.js-sound/wiki/Contribute#linting

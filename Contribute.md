@@ -19,11 +19,13 @@ _If you have contributions, feedback, bug reports, or ideas to share, get involv
 
 5. Run ```npm install``` from the command line. This downloads the node modules that we use to build the p5.sound.js file from the source files in the src folder, as well as modules used for running tests and other tasks.
 
-6. From there, simply find the module you want to edit by looking for its files in the ```/src``` folder. Then, re-build the library by calling ```grunt``` from the command line when you are ready to try out your changes.
+6. Editing/Adding new features: Simply find the module you want to edit by looking for its files in the ```/src``` folder. Then, re-build the library by calling ```grunt``` from the command line when you are ready to try out your changes.
 
-  You are welcome to create a new sketch in the ```/examples``` folder to test manually. You can also write automatic tests that describe how the module should work, add documentation, and fix Check out the [p5.js setup instructions](https://github.com/lmccart/p5.js/wiki/Development) for more details.
+7. Editing/Adding new examples: You are welcome to create a new sketch in the ```/examples``` folder to test manually. After you have created your sketch, you can add it to the main examples page by running `node gh-page/generator.js` from the main directory. This re-generates the index.html file from all the examples in the ```/examples``` folder.
 
-7. To add changes, commit your work and push your changes to your fork. Then [submit a pull request](https://help.github.com/articles/creating-a-pull-request).
+8. You can also write automatic tests that describe how the module should work and add documentation. Check out the [p5.js setup instructions](https://github.com/lmccart/p5.js/wiki/Development) for more details.
+
+9. To add changes, commit your work and push your changes to your fork. Then [submit a pull request](https://help.github.com/articles/creating-a-pull-request).
 
 
 ### Overview

@@ -12,7 +12,7 @@ First, clone the p5.js repo and install all packages. Then...
 > To preview it locally, run grunt yui:dev and view it as http://localhost:9001/docs/reference/.
 
 
---OR-- use [this node.js script](https://gist.github.com/therewasaguy/1e397ff8762323372c2d32fd93bafb91) that attemts to automate ^.
+--OR-- use [this node.js script](https://gist.github.com/therewasaguy/1e397ff8762323372c2d32fd93bafb91) that attempts to automate ^.
 
 
 --OR-- use [this node.js script](https://gist.github.com/therewasaguy/e6ee64ca3d46ed5cc88898196c77050f) if you want to bring in the p5.js-website repo, too.

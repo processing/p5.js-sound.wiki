@@ -112,11 +112,7 @@ Some helpful links:
     - Tests live in "test/unit/<unit_name>" and are linked via "[test/test.html](https://github.com/processing/p5.js-sound/blob/master/test/test.html)" 
     - [More info on Testing with p5.js](https://github.com/processing/p5.js/wiki/Development#testing)
   6. **Document Changes** ^
-    - Documentation is generated automatically from inline comments when you run ``grunt yui``
-    - [p5.js Inline Documentation guide](https://github.com/processing/p5.js/wiki/Inline-documentation)
-    - [DocBlockr](https://github.com/spadgos/sublime-jsdocs) is a Sublime Text package to help auto-format your inline docs.
-    - Example: ellipse() [src](https://github.com/processing/p5.js/blob/master/src/shape/2d_primitives.js#L112) / [doc](http://p5js.org/reference/#/p5/ellipse)
-    - To view your changes, clone the [p5.js-website repo](https://github.com/processing/p5.js-website) and replace the [reference/data.json](https://github.com/processing/p5.js-website/blob/master/reference/data.json) file with the new file from your p5.js repo. ***Note: The p5.js website needs a PHP server in order to run.
+    Info [here](https://github.com/processing/p5.js-sound/wiki/Documentation)
   7. **Commit Your Changes**
     - ``git add <files you want to include>``
     - ``git commit -m <your short commit message>``

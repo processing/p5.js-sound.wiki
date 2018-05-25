@@ -6,7 +6,7 @@ You can write documentation by following the [p5.js documentation guide](https:/
 
 First, clone the p5.js repo and install all packages. Then...
 
-1. Build a new version of p5.sound.js from the p5.js-sound repo
+1. Build a new version of p5.sound.js from the p5.js-sound repo by running `grunt`.
 2. Move that file to your local p5.js repo, replacing `p5.js/libs/addons/p5.sound.js`
 3. Follow the instructions [here](https://github.com/processing/p5.js/blob/master/developer_docs/inline_documentation.md#generating-documentation) for generating documentation:
 > To preview it locally, run grunt yui:dev and view it as http://localhost:9001/docs/reference/.

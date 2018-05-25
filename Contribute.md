@@ -52,14 +52,14 @@ To get started:
    npm install
    ```
 2. Add test files corresponding to files in `src` (more info about Chai assert style TDD phrasing [here](http://chaijs.com/api/assert/)). 
-3. Link to the src and test files in `test.html`. 
-4. Run the tests in the browser (see below)
+3. Register your new test files by adding their names to the `allTests` array in `test.js`. 
+4. Run the tests in the browser (see below).
 
 #### Running tests in the browser
 It is useful to run tests in the browser, especially when trying to debug test failures on different browsers. To run the tests in the browser:
 
-1. Run the connect server. ```grunt connect -keepalive``` or ```python -m SimpleHTTPServer```
-2. Open `localhost:8000/test/test.html` in your favourite web browser, or multiple browsers.
+1. Run the connect server. ```grunt serve``` or ```python -m SimpleHTTPServer```
+2. Open `localhost:8000/test` in your favourite web browser, or multiple browsers.
 
 # Code style (Linting)
 We use [eslint](http://eslint.org/) to help with code styling and conventions. The goal is to have some consistent styles that nudge all contributors towards good standards/best practices without the need to get nitpicky in code review. It is optional for now, but should be helpful for developers who choose to use it. 

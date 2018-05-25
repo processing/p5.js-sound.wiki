@@ -4,12 +4,14 @@ You can write documentation by following the [p5.js documentation guide](https:/
 
 ### Preview documentation
 
-First, clone the p5.js repo and install all packages. Then...
+1. First, clone the p5.js repo and install all packages. Then...
+2. Build a new version of `p5.sound.js` by running `grunt` in the p5.js-sound repo.
+3. Move that file to your local p5.js repo, replacing `p5.js/libs/addons/p5.sound.js`
+4. Follow the instructions [here](https://github.com/processing/p5.js/blob/master/developer_docs/inline_documentation.md#generating-documentation) for generating documentation:
 
-1. Build a new version of p5.sound.js from the p5.js-sound repo by running `grunt`.
-2. Move that file to your local p5.js repo, replacing `p5.js/libs/addons/p5.sound.js`
-3. Follow the instructions [here](https://github.com/processing/p5.js/blob/master/developer_docs/inline_documentation.md#generating-documentation) for generating documentation:
-> To preview it locally, run grunt yui:dev and view it as http://localhost:9001/docs/reference/.
+    > Run `grunt yui:build` once first to generate all local files needed
+
+    > To preview it locally, run `grunt yui:dev` and view it as [http://localhost:9001/docs/reference/](http://localhost:9001/docs/reference/).
 
 
 --OR-- use [this node.js script](https://gist.github.com/therewasaguy/1e397ff8762323372c2d32fd93bafb91) that attempts to automate ^.

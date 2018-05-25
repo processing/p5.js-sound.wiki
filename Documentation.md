@@ -13,6 +13,7 @@ You can write documentation by following the [p5.js documentation guide](https:/
 
     > To preview it locally, run `grunt yui:dev` and view it as [http://localhost:9001/docs/reference/](http://localhost:9001/docs/reference/).
 
+    (p5.js-sound documentation will appear at http://127.0.0.1:9001/docs/reference/#/libraries/p5.sound)
 
 --OR-- use [this node.js script](https://gist.github.com/therewasaguy/1e397ff8762323372c2d32fd93bafb91) that attempts to automate ^.
 

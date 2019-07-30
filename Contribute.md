@@ -6,7 +6,7 @@ _If you have contributions, feedback, bug reports, or ideas to share, get involv
 1. [Fork](https://help.github.com/articles/fork-a-repo) the library to your own github account
 2. Open up the terminal, and clone the library to your local computer
    ```
-   git clone git@github/<your github username>/p5.js-sound.git
+   git clone https://github.com/<your github username>/p5.js-sound
    ```
 3. Navigate to within the ```p5.js-sound``` folder. You can type ```cd``` (change directory) and then drag the folder into the terminal window to copy the address of the folder.
 4. Install the following dependencies:

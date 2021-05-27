@@ -13,4 +13,4 @@ Here's how to release a new version of the p5.sound library
 
 - Make a PR to p5.js replacing with the newly compiled p5.sound.js and p5.sound.min.js files. Include a description of the release in the PR
 - Make a PR to p5.js-website replacing with the newly compiled p5.sound.js and p5.sound.min.js files. Include a description of the release in the PR
-- ...wait for a new release of p5.js to include our updated version (not sure what the process is for this at the moment!)
+- ...wait for a new release of p5.js to include our updated version (see https://github.com/processing/p5.js/blob/main/contributor_docs/release_process.md )

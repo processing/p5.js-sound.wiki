@@ -85,7 +85,7 @@ Some helpful links:
 
   0. **Install System Tools:**
     - [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
-    - [node.js](nodejs.org) (includes npm, the Node Package Manager)
+    - [node.js](https://nodejs.org) (includes npm, the Node Package Manager)
     - Grunt CLI: ``npm install -g grunt-cli``
   1. **Fork, Clone, Configure Remotes, Install Dependencies**
     - Fork https://github.com/processing/p5.js-sound to your github account.

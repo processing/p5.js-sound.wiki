@@ -1,5 +1,5 @@
 # Contribute
-_If you have contributions, feedback, bug reports, or ideas to share, get involved! [Join the discussion on github](https://github.com/processing/p5.js-sound/issues) to let the community know what you plan to work on (and to make sure we're not already working on it). There is plenty to do...check out the [to do list](https://github.com/processing/p5.js-sound/blob/master/todo.md)._
+_If you have contributions, feedback, bug reports, or ideas to share, get involved! [Join the discussion on github](https://github.com/processing/p5.js-sound/issues) to let the community know what you plan to work on (and to make sure we're not already working on it). There is plenty to do...check out the [to do list](https://github.com/processing/p5.js-sound/blob/main/todo.md)._
 
 # Installation
 
@@ -33,15 +33,15 @@ Once you are set up, you can make changes in a variety of ways:
 
 - **Creating examples** You are welcome to create a new sketch in the `/examples` folder to test manually. After you have created your sketch, you can add it to the main examples page by running `node gh-page/generator.js` from the main directory. This re-generates the index.html file from all the examples in the `/examples` folder. These examples can be accessed by first running `grunt dev` from the repository root then navigating to `localhost:8000` within your browser.
 
-- **Writing documentation** `p5.js-sound` uses inline documentation. A good example for how to format and write inline documentation can be seen in [p5.Oscillator](https://github.com/processing/p5.js-sound/blob/master/src/oscillator.js). Check out the [documentation page](https://github.com/processing/p5.js-sound/wiki/Documentation) for more details.
+- **Writing documentation** `p5.js-sound` uses inline documentation. A good example for how to format and write inline documentation can be seen in [p5.Oscillator](https://github.com/processing/p5.js-sound/blob/main/src/oscillator.js). Check out the [documentation page](https://github.com/processing/p5.js-sound/wiki/Documentation) for more details.
 
 - **Writing automatic tests** More information [below](#testing).
 
-To submit your changes, commit your work and push your changes to your fork. Then [submit a pull request](https://help.github.com/articles/creating-a-pull-request) to merge your changes into the master branch.
+To submit your changes, commit your work and push your changes to your fork. Then [submit a pull request](https://help.github.com/articles/creating-a-pull-request) to merge your changes into the main branch.
 
 # Testing
 
-Ideally, all new functions will be implemented with unit tests and inline documentation. Examples of unit tests can be found in the [tests](https://github.com/processing/p5.js-sound/tree/master/test/tests) directory. Directions for adding your own tests and including them are below.
+Ideally, all new functions will be implemented with unit tests and inline documentation. Examples of unit tests can be found in the [tests](https://github.com/processing/p5.js-sound/tree/main/test/tests) directory. Directions for adding your own tests and including them are below.
 
 The testing is done with the [mocha](http://visionmedia.github.io/mocha/) test framework and by running the tests in a browser window.
 
@@ -81,7 +81,7 @@ Some helpful links:
 - [EditorConfig](http://editorconfig.org/#download)
 
 
-# Master branch development
+# Main branch development
 
   0. **Install System Tools:**
     - [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
@@ -96,8 +96,8 @@ Some helpful links:
     - Install Dependencies: ``npm install``  --> This creates a folder called "node_modules" with all the dependencies listed in "package.json"
   2. **Get Latest Changes** ^
     - If you cloned a while ago, get the latest changes from upstream:
-      - ``git checkout master`` --> switch to your "master" branch
-      - ``git pull upstream master`` --> pull changes from the "master" branch of the remote repo we called "upstream"
+      - ``git checkout main`` --> switch to your "main" branch
+      - ``git pull upstream main`` --> pull changes from the "main" branch of the remote repo we called "upstream"
   3. **Create a new branch** ^
     - ``git checkout -b <topic-branch-name>``
       -  ``-b`` creates the branch
@@ -106,11 +106,11 @@ Some helpful links:
       - *This is a good idea in case your PR is not accepted right away, and you want to work on something else in the meantime. Because any commits you make to a branch with an unresolved pull requests will be added to the pull request.*
   4. **Make Some Edits...**
     - p5.sound.js and p5.sound.min.js are built from the modules in the /src folder. Edit your module(s)
-    - ``grunt`` --> builds new version of the library. Also runs a bunch of other tasks defined in Gruntfile.js, including jshint which enforces [these style guidelines](https://github.com/processing/p5.sound.js/blob/master/src/.jshintrc).
+    - ``grunt`` --> builds new version of the library. Also runs a bunch of other tasks defined in Gruntfile.js, including jshint which enforces [these style guidelines](https://github.com/processing/p5.sound.js/blob/main/src/.jshintrc).
     - ``grunt watch`` --> every time you save, grunt re-builds the library
     - *Recommended: create an example in the /examples folder to manually test whatever you're working on if it is a bug fix or new feature. You may consider adding this as an example, or leave it out when you commit changes.*
   5. **Write Automated Tests** ^
-    - Tests live in "test/unit/<unit_name>" and are linked via "[test/test.html](https://github.com/processing/p5.js-sound/blob/master/test/test.html)" 
+    - Tests live in "test/unit/<unit_name>" and are linked via "[test/test.html](https://github.com/processing/p5.js-sound/blob/main/test/test.html)" 
     - [More info on Testing with p5.js](https://github.com/processing/p5.js/wiki/Development#testing)
   6. **Document Changes** ^
     Info [here](https://github.com/processing/p5.js-sound/wiki/Documentation)
@@ -120,11 +120,11 @@ Some helpful links:
     - Commit messages should explain what change(s) you made in the imperitive tense, i.e. "fix bug with ellipse"
     - If you have a messy commit history, you can use [git rebase](https://help.github.com/articles/about-git-rebase/) to tidy up before sending the pull request.
   8. **Locally Merge (or rebase) Upstream Changes** ^
-    -  ``git pull upstream master`` --> merge your changes with upstream changes
-    -  Or, ``git pull --rebase upstream master`` --> applies your changes ontop of the upstream changes
+    -  ``git pull upstream main`` --> merge your changes with upstream changes
+    -  Or, ``git pull --rebase upstream main`` --> applies your changes ontop of the upstream changes
   9. **Push To Your Fork**
     - `` git push origin <topic-branch-name>``
-  10. **Open Pull Request to p5.sound master branch**
+  10. **Open Pull Request to p5.sound main branch**
     - GitHub info on [Creating](https://help.github.com/articles/creating-a-pull-request) & [Using Pull Requests](https://help.github.com/articles/using-pull-requests/)
     - Clear description of changes, clear title, imperative tense (i.e. "fix bug")
   11. **Discuss & Amend Pull Request**

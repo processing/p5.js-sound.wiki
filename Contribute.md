@@ -43,7 +43,7 @@ To submit your changes, commit your work and push your changes to your fork. The
 
 Ideally, all new functions will be implemented with unit tests and inline documentation. Examples of unit tests can be found in the [tests](https://github.com/processing/p5.js-sound/tree/main/test/tests) directory. Directions for adding your own tests and including them are below.
 
-The testing is done with the [mocha](http://visionmedia.github.io/mocha/) test framework and by running the tests in a browser window.
+The testing is done with the [mocha](https://mochajs.org/) test framework and by running the tests in a browser window.
 
 To get started:
 
